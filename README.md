@@ -35,9 +35,6 @@ An IoT-based industrial fire detection and emergency response prototype develope
 4. Alarm system activates
 5. Sprinkler automatically turns on
 
-## Screenshots
-
-(Add screenshots here)
 
 ## Author
 
